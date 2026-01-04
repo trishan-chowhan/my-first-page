@@ -1,0 +1,16 @@
+h1{
+    color: blue;
+    background-color: blueviolet;
+    background-position: top;
+}
+
+body{
+    background-color: aqua;
+    background-image: url(google.png);
+    background-repeat: no-repeat;
+    background-position: right;
+}
+
+p{
+    color: brown;
+}
